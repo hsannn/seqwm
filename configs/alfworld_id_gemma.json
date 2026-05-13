@@ -1,0 +1,34 @@
+{
+    "_comment": "ALFWorld ID (valid_seen) — Gemma-4-E4B-it",
+    "alfworld": {
+        "base_config": "configs/alfworld_base_config.yaml",
+        "split": "valid_seen",
+        "num_tasks": 50,
+        "seed": 2025
+    },
+    "llm": {
+        "model": "google/gemma-4-E4B-it",
+        "use_local": true,
+        "device": "cuda",
+        "torch_dtype": "bfloat16"
+    },
+    "exp_rounds": 1,
+    "temperature": 0.7,
+    "num_few_shot": 1,
+    "watermark": {
+        "key": 2025,
+        "n_guide": 3,
+        "n_min": 2,
+        "window_size": 3,
+        "threshold": 2.0,
+        "gamma_base": 0.5,
+        "gamma_min": 0.3,
+        "gamma_max": 1.5,
+        "alpha": 0.5,
+        "delta": 0.2,
+        "m_channels": 8,
+        "gamma_mc": 2.0,
+        "M_calibration": 1000,
+        "detection_alpha": 0.01
+    }
+}

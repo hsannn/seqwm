@@ -1,0 +1,40 @@
+{
+    "_comment": "Multi-channel watermark experiment (NeurIPS main table). Modes: baseline, watermark (single-ch), multi_channel.",
+    "data_mode": "toolbench",
+    "toolbench_data": {
+        "path": "/scratch2/sunny5574/AgentMark/experiments/toolbench/data/data/instruction/G1_query.json",
+        "format": "instruction",
+        "max_queries": 50,
+        "min_apis": 6
+    },
+    "llm": {
+        "model": "meta-llama/Llama-3.2-3B-Instruct",
+        "use_local": true,
+        "device": "cuda",
+        "torch_dtype": "float16"
+    },
+    "num_rounds": 50,
+    "exp_rounds": 3,
+    "temperature": 0.7,
+    "profiles": [
+        "active_calm"
+    ],
+    "watermark": {
+        "key": 2025,
+        "n_guide": 3,
+        "n_min": 2,
+        "window_size": 3,
+        "threshold": 2.0,
+        "_comment_single_channel": "single-channel baseline params (mode=watermark)",
+        "gamma_base": 0.5,
+        "gamma_min": 0.3,
+        "gamma_max": 1.5,
+        "alpha": 0.5,
+        "delta": 0.2,
+        "_comment_multi_channel": "multi-channel params (mode=multi_channel)",
+        "m_channels": 8,
+        "gamma_mc": 2.0,
+        "M_calibration": 200,
+        "detection_alpha": 0.01
+    }
+}

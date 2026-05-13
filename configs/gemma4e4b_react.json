@@ -1,0 +1,43 @@
+{
+    "_comment": "Gemma-4-E4B-it ReAct experiment on ToolBench (3 modes parallel)",
+    "data_mode": "react",
+    "toolbench_data": {
+        "path": "/scratch2/sunny5574/AgentMark/experiments/toolbench/data/data/instruction/G1_query.json",
+        "format": "instruction",
+        "max_queries": 200,
+        "min_apis": 6
+    },
+    "llm": {
+        "model": "google/gemma-4-E4B-it",
+        "use_local": true,
+        "device": "cuda",
+        "torch_dtype": "bfloat16"
+    },
+    "num_rounds": 200,
+    "max_steps_per_episode": 6,
+    "exp_rounds": 1,
+    "temperature": 0.7,
+    "profiles": ["active_calm"],
+    "evaluation": {
+        "enable": true,
+        "judge_model": "gpt-5.4-mini",
+        "evaluate_times": 1,
+        "temperature": 0.0
+    },
+    "watermark": {
+        "key": 2025,
+        "n_guide": 3,
+        "n_min": 2,
+        "window_size": 3,
+        "threshold": 2.0,
+        "gamma_base": 0.5,
+        "gamma_min": 0.3,
+        "gamma_max": 1.5,
+        "alpha": 0.5,
+        "delta": 0.2,
+        "m_channels": 8,
+        "gamma_mc": 2.0,
+        "M_calibration": 1000,
+        "detection_alpha": 0.01
+    }
+}

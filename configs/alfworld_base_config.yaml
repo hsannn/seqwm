@@ -1,0 +1,36 @@
+dataset:
+  data_path: '/home/sunny5574/.cache/alfworld/json_2.1.1/train'
+  eval_id_data_path: '/home/sunny5574/.cache/alfworld/json_2.1.1/valid_seen'
+  eval_ood_data_path: '/home/sunny5574/.cache/alfworld/json_2.1.1/valid_unseen'
+  num_train_games: -1
+  num_eval_games: -1
+
+logic:
+  domain: '/home/sunny5574/miniconda3/envs/seqwm/lib/python3.10/site-packages/alfworld/data/alfred.pddl'
+  grammar: '/home/sunny5574/miniconda3/envs/seqwm/lib/python3.10/site-packages/alfworld/data/alfred.twl2'
+
+env:
+  type: 'AlfredTWEnv'
+  domain_randomization: False
+  task_types: [1, 2, 3, 4, 5, 6]
+  expert_timeout_steps: 150
+  expert_type: "handcoded"
+  goal_desc_human_anns_prob: 0.0
+
+general:
+  random_seed: 2025
+  use_cuda: False
+  training_method: 'dagger'
+  training:
+    batch_size: 1
+    max_episode_length: 50
+  evaluate:
+    batch_size: 1
+    max_episode_length: 50
+
+dagger:
+  training:
+    max_nb_steps_per_episode: 50
+    batch_size: 1
+  evaluate:
+    batch_size: 1

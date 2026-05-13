@@ -216,3 +216,34 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# custom
+baselines/
+mds_and_figures/
+scripts/launch_ablation_no_history_tb.sh
+scripts/launch_ablation_no_history.sh
+scripts/launch_alfworld_gemma.sh
+scripts/launch_alfworld_parallel.sh
+scripts/launch_alfworld_remaining_2way.sh
+scripts/launch_alfworld_remaining.sh
+scripts/launch_alfworld.sh
+scripts/launch_am_toolbench_gemma_refix.sh
+scripts/launch_amrefix.sh
+scripts/launch_gemma_sweeps_chain.sh
+scripts/launch_gemma_sweeps_pro6000.sh
+scripts/launch_gemma4e4b.sh
+scripts/launch_llama_main.sh
+scripts/launch_main_experiment.sh
+scripts/launch_oasis_gemma.sh
+scripts/launch_oasis.sh
+scripts/launch_qwen_alfworld_ood.sh
+scripts/launch_qwen_batch1.sh
+scripts/launch_qwen_batch2.sh
+scripts/launch_qwen_oasis.sh
+scripts/launch_sweep_gemma_alfworld_id.sh
+scripts/launch_sweep_gemma_oasis.sh
+scripts/launch_sweep_gemma_tb.sh
+scripts/launch_sweep_llama_gamma25.sh
+scripts/launch_sweep_oasis_3model.sh
+scripts/launch_sweep_wm.sh
+*.ipynb

@@ -1,0 +1,3108 @@
+{
+  "alfworld_id": {
+    "baseline": {
+      "per_task": [
+        {
+          "T": 30,
+          "z": 0.5938419054926157,
+          "p": 0.2967032967032967,
+          "S": 20,
+          "S_exp": 17.647,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 0
+        },
+        {
+          "T": 35,
+          "z": 0.7970306558012074,
+          "p": 0.25574425574425574,
+          "S": 31,
+          "S_exp": 27.143,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 3
+        },
+        {
+          "T": 35,
+          "z": -0.025570103357304027,
+          "p": 0.5354645354645354,
+          "S": 70,
+          "S_exp": 70.19,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 4
+        },
+        {
+          "T": 35,
+          "z": -0.4855186402447328,
+          "p": 0.7282717282717283,
+          "S": 14,
+          "S_exp": 15.853,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 6
+        },
+        {
+          "T": 35,
+          "z": -0.12189459436495313,
+          "p": 0.5694305694305695,
+          "S": 20,
+          "S_exp": 20.546,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 8
+        },
+        {
+          "T": 15,
+          "z": 1.2292674199038578,
+          "p": 0.13586413586413587,
+          "S": 39,
+          "S_exp": 33.089,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 11
+        },
+        {
+          "T": 23,
+          "z": -0.040330747336724544,
+          "p": 0.5564435564435565,
+          "S": 10,
+          "S_exp": 10.123,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 12
+        },
+        {
+          "T": 25,
+          "z": -0.42705827099375376,
+          "p": 0.6933066933066933,
+          "S": 28,
+          "S_exp": 30.126,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 14
+        },
+        {
+          "T": 35,
+          "z": 0.5066270410819439,
+          "p": 0.33466533466533466,
+          "S": 23,
+          "S_exp": 20.859,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 15
+        },
+        {
+          "T": 30,
+          "z": -0.22302815168609144,
+          "p": 0.6143856143856143,
+          "S": 32,
+          "S_exp": 33.217,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 16
+        },
+        {
+          "T": 30,
+          "z": 1.363063509351769,
+          "p": 0.11388611388611389,
+          "S": 30,
+          "S_exp": 23.653,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 21
+        },
+        {
+          "T": 15,
+          "z": 1.7200459930188312,
+          "p": 0.059940059940059943,
+          "S": 30,
+          "S_exp": 22.653,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 24
+        },
+        {
+          "T": 35,
+          "z": -0.46139126889470256,
+          "p": 0.6973026973026973,
+          "S": 39,
+          "S_exp": 41.636,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 25
+        },
+        {
+          "T": 35,
+          "z": 0.48457726697436154,
+          "p": 0.35764235764235763,
+          "S": 41,
+          "S_exp": 38.308,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 26
+        },
+        {
+          "T": 30,
+          "z": -1.2521431748744656,
+          "p": 0.922077922077922,
+          "S": 22,
+          "S_exp": 28.482,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 27
+        },
+        {
+          "T": 35,
+          "z": 0.40906862198069155,
+          "p": 0.3726273726273726,
+          "S": 17,
+          "S_exp": 15.449,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 29
+        },
+        {
+          "T": 35,
+          "z": 0.7061782767046422,
+          "p": 0.25274725274725274,
+          "S": 33,
+          "S_exp": 29.497,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 31
+        },
+        {
+          "T": 30,
+          "z": -0.22286899192895385,
+          "p": 0.6023976023976024,
+          "S": 32,
+          "S_exp": 33.192,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 44
+        },
+        {
+          "T": 30,
+          "z": -0.37549088061649843,
+          "p": 0.6763236763236763,
+          "S": 23,
+          "S_exp": 24.759,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 45
+        },
+        {
+          "T": 35,
+          "z": -0.7981049722165332,
+          "p": 0.8231768231768232,
+          "S": 13,
+          "S_exp": 16.064,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 48
+        },
+        {
+          "T": 35,
+          "z": 0.456782912130074,
+          "p": 0.35764235764235763,
+          "S": 22,
+          "S_exp": 19.989,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 50
+        },
+        {
+          "T": 15,
+          "z": -0.2858410652131211,
+          "p": 0.6383616383616384,
+          "S": 19,
+          "S_exp": 20.199,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 52
+        },
+        {
+          "T": 35,
+          "z": 0.8587014449130066,
+          "p": 0.22077922077922077,
+          "S": 38,
+          "S_exp": 33.33,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 58
+        },
+        {
+          "T": 15,
+          "z": 0.39248971239458247,
+          "p": 0.3926073926073926,
+          "S": 30,
+          "S_exp": 28.152,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 59
+        },
+        {
+          "T": 35,
+          "z": 0.5001647682004687,
+          "p": 0.3356643356643357,
+          "S": 25,
+          "S_exp": 22.712,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 65
+        },
+        {
+          "T": 15,
+          "z": -1.707146396073804,
+          "p": 0.974025974025974,
+          "S": 16,
+          "S_exp": 23.514,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 66
+        },
+        {
+          "T": 30,
+          "z": -0.5846123511201685,
+          "p": 0.7402597402597403,
+          "S": 31,
+          "S_exp": 34.138,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 69
+        },
+        {
+          "T": 30,
+          "z": -0.011732631950243879,
+          "p": 0.5354645354645354,
+          "S": 57,
+          "S_exp": 57.079,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 70
+        },
+        {
+          "T": 15,
+          "z": -2.042461148306916,
+          "p": 0.988011988011988,
+          "S": 16,
+          "S_exp": 25.52,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 76
+        },
+        {
+          "T": 30,
+          "z": -1.4710800163181421,
+          "p": 0.948051948051948,
+          "S": 32,
+          "S_exp": 40.257,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 77
+        },
+        {
+          "T": 35,
+          "z": -0.7554869936077757,
+          "p": 0.7962037962037962,
+          "S": 35,
+          "S_exp": 39.498,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 78
+        },
+        {
+          "T": 16,
+          "z": 0.4385369412010675,
+          "p": 0.38961038961038963,
+          "S": 8,
+          "S_exp": 6.874,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 81
+        },
+        {
+          "T": 35,
+          "z": -0.5751577737246623,
+          "p": 0.7542457542457542,
+          "S": 22,
+          "S_exp": 24.776,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 90
+        },
+        {
+          "T": 30,
+          "z": 0.7263313777020306,
+          "p": 0.2597402597402597,
+          "S": 21,
+          "S_exp": 18.048,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 95
+        },
+        {
+          "T": 15,
+          "z": -0.7107790480037932,
+          "p": 0.7842157842157842,
+          "S": 30,
+          "S_exp": 33.625,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 96
+        },
+        {
+          "T": 30,
+          "z": -3.2275792453514884,
+          "p": 1.0,
+          "S": 5,
+          "S_exp": 18.137,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 97
+        },
+        {
+          "T": 35,
+          "z": 1.589806949395628,
+          "p": 0.06893106893106893,
+          "S": 43,
+          "S_exp": 34.163,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 98
+        },
+        {
+          "T": 30,
+          "z": 0.23475874117083173,
+          "p": 0.43656343656343655,
+          "S": 19,
+          "S_exp": 18.006,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 99
+        },
+        {
+          "T": 15,
+          "z": -0.9468468965641028,
+          "p": 0.8731268731268731,
+          "S": 12,
+          "S_exp": 15.416,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 100
+        },
+        {
+          "T": 35,
+          "z": -1.4488568747182677,
+          "p": 0.938061938061938,
+          "S": 59,
+          "S_exp": 69.097,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 102
+        },
+        {
+          "T": 25,
+          "z": -1.2369973317861043,
+          "p": 0.9150849150849151,
+          "S": 16,
+          "S_exp": 21.554,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 107
+        },
+        {
+          "T": 35,
+          "z": 0.12739947361469572,
+          "p": 0.48151848151848153,
+          "S": 23,
+          "S_exp": 22.406,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 110
+        },
+        {
+          "T": 15,
+          "z": 0.42820241926509517,
+          "p": 0.3726273726273726,
+          "S": 23,
+          "S_exp": 21.268,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 112
+        },
+        {
+          "T": 35,
+          "z": -0.7110365660163739,
+          "p": 0.7862137862137862,
+          "S": 26,
+          "S_exp": 29.648,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 113
+        },
+        {
+          "T": 30,
+          "z": 1.5560192147788245,
+          "p": 0.08691308691308691,
+          "S": 19,
+          "S_exp": 13.488,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 118
+        },
+        {
+          "T": 35,
+          "z": 0.6520842410785856,
+          "p": 0.2777222777222777,
+          "S": 27,
+          "S_exp": 23.939,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 122
+        },
+        {
+          "T": 35,
+          "z": -1.1557357020011454,
+          "p": 0.9140859140859141,
+          "S": 18,
+          "S_exp": 23.342,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 125
+        },
+        {
+          "T": 25,
+          "z": 0.19901613485171715,
+          "p": 0.45054945054945056,
+          "S": 73,
+          "S_exp": 71.625,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 126
+        },
+        {
+          "T": 15,
+          "z": 2.0355401136604385,
+          "p": 0.03996003996003996,
+          "S": 26,
+          "S_exp": 18.123,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 128
+        },
+        {
+          "T": 35,
+          "z": 1.1846264643087256,
+          "p": 0.13386613386613386,
+          "S": 26,
+          "S_exp": 20.519,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 135
+        }
+      ],
+      "aggregate": {
+        "n_tasks": 50,
+        "mean_z": -0.04229176476590261,
+        "median_z": -0.018651367653773954,
+        "std_z": 1.0363487507623539,
+        "mean_p": 0.5297702297702298,
+        "median_p": 0.5354645354645354,
+        "frac_p_lt_10": 0.08,
+        "frac_p_lt_05": 0.02,
+        "frac_p_lt_01": 0.0,
+        "min_p": 0.03996003996003996,
+        "max_z": 2.0355401136604385
+      }
+    },
+    "watermark": {
+      "per_task": [
+        {
+          "T": 30,
+          "z": 0.015351507737317116,
+          "p": 0.5264735264735265,
+          "S": 18,
+          "S_exp": 17.94,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 0
+        },
+        {
+          "T": 35,
+          "z": -1.5830243054446769,
+          "p": 0.9600399600399601,
+          "S": 19,
+          "S_exp": 26.837,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 3
+        },
+        {
+          "T": 35,
+          "z": 2.7579972179059067,
+          "p": 0.005994005994005994,
+          "S": 87,
+          "S_exp": 67.401,
+          "detected": true,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 4
+        },
+        {
+          "T": 35,
+          "z": 1.022667668340175,
+          "p": 0.18981018981018982,
+          "S": 20,
+          "S_exp": 15.917,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 6
+        },
+        {
+          "T": 35,
+          "z": 0.4752836692041923,
+          "p": 0.3546453546453546,
+          "S": 23,
+          "S_exp": 20.911,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 8
+        },
+        {
+          "T": 15,
+          "z": 0.8287545220964577,
+          "p": 0.23476523476523475,
+          "S": 38,
+          "S_exp": 34.062,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 11
+        },
+        {
+          "T": 30,
+          "z": -1.2168439092914625,
+          "p": 0.919080919080919,
+          "S": 9,
+          "S_exp": 13.46,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 12
+        },
+        {
+          "T": 25,
+          "z": 1.4977857784270356,
+          "p": 0.08891108891108891,
+          "S": 37,
+          "S_exp": 29.584,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 14
+        },
+        {
+          "T": 35,
+          "z": 0.26780948442828384,
+          "p": 0.4195804195804196,
+          "S": 22,
+          "S_exp": 20.786,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 15
+        },
+        {
+          "T": 30,
+          "z": 0.10244143927695631,
+          "p": 0.4755244755244755,
+          "S": 33,
+          "S_exp": 32.457,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 16
+        },
+        {
+          "T": 30,
+          "z": -1.275765953771145,
+          "p": 0.9210789210789211,
+          "S": 18,
+          "S_exp": 23.88,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 21
+        },
+        {
+          "T": 15,
+          "z": -0.6045048755475281,
+          "p": 0.7492507492507493,
+          "S": 20,
+          "S_exp": 22.588,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 24
+        },
+        {
+          "T": 35,
+          "z": -1.05013845120948,
+          "p": 0.8591408591408591,
+          "S": 35,
+          "S_exp": 41.374,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 25
+        },
+        {
+          "T": 35,
+          "z": 0.4537662619834686,
+          "p": 0.3546453546453546,
+          "S": 41,
+          "S_exp": 38.377,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 26
+        },
+        {
+          "T": 30,
+          "z": -0.8732331930994187,
+          "p": 0.8361638361638362,
+          "S": 24,
+          "S_exp": 28.351,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 27
+        },
+        {
+          "T": 35,
+          "z": -0.9834077371791813,
+          "p": 0.8731268731268731,
+          "S": 12,
+          "S_exp": 15.799,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 29
+        },
+        {
+          "T": 35,
+          "z": -0.4603448527395722,
+          "p": 0.6983016983016983,
+          "S": 27,
+          "S_exp": 29.464,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 31
+        },
+        {
+          "T": 30,
+          "z": -0.22610122120760384,
+          "p": 0.6133866133866134,
+          "S": 32,
+          "S_exp": 33.185,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 44
+        },
+        {
+          "T": 30,
+          "z": -0.9741493497267879,
+          "p": 0.8651348651348651,
+          "S": 20,
+          "S_exp": 24.327,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 45
+        },
+        {
+          "T": 35,
+          "z": -0.24419318937492307,
+          "p": 0.6123876123876124,
+          "S": 15,
+          "S_exp": 15.964,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 48
+        },
+        {
+          "T": 35,
+          "z": 0.46098864661090116,
+          "p": 0.3696303696303696,
+          "S": 22,
+          "S_exp": 20.015,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 50
+        },
+        {
+          "T": 15,
+          "z": -0.9677566045355409,
+          "p": 0.8681318681318682,
+          "S": 16,
+          "S_exp": 19.952,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 52
+        },
+        {
+          "T": 35,
+          "z": -0.05208505459572034,
+          "p": 0.5574425574425574,
+          "S": 33,
+          "S_exp": 33.282,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 58
+        },
+        {
+          "T": 15,
+          "z": -0.38084862305040423,
+          "p": 0.6813186813186813,
+          "S": 28,
+          "S_exp": 29.796,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 59
+        },
+        {
+          "T": 35,
+          "z": 0.70754090757219,
+          "p": 0.26873126873126874,
+          "S": 26,
+          "S_exp": 22.832,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 65
+        },
+        {
+          "T": 15,
+          "z": -0.5610734898304771,
+          "p": 0.7472527472527473,
+          "S": 22,
+          "S_exp": 24.488,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 66
+        },
+        {
+          "T": 30,
+          "z": 0.2007006139351043,
+          "p": 0.4515484515484515,
+          "S": 34,
+          "S_exp": 32.948,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 69
+        },
+        {
+          "T": 30,
+          "z": -0.36546411016973773,
+          "p": 0.6633366633366633,
+          "S": 52,
+          "S_exp": 54.339,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 70
+        },
+        {
+          "T": 15,
+          "z": -0.9629723354116478,
+          "p": 0.8611388611388612,
+          "S": 22,
+          "S_exp": 26.271,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 76
+        },
+        {
+          "T": 30,
+          "z": 1.5937954315348237,
+          "p": 0.06493506493506493,
+          "S": 49,
+          "S_exp": 39.836,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 77
+        },
+        {
+          "T": 35,
+          "z": -0.5133711324451888,
+          "p": 0.7202797202797203,
+          "S": 37,
+          "S_exp": 40.017,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 78
+        },
+        {
+          "T": 30,
+          "z": 1.5912749230716934,
+          "p": 0.08091908091908091,
+          "S": 19,
+          "S_exp": 13.391,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 81
+        },
+        {
+          "T": 35,
+          "z": -0.46759520162049495,
+          "p": 0.7152847152847153,
+          "S": 22,
+          "S_exp": 24.232,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 90
+        },
+        {
+          "T": 30,
+          "z": 0.3167793695926616,
+          "p": 0.4175824175824176,
+          "S": 19,
+          "S_exp": 17.689,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 95
+        },
+        {
+          "T": 15,
+          "z": 0.8718846917413611,
+          "p": 0.22677322677322678,
+          "S": 37,
+          "S_exp": 32.848,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 96
+        },
+        {
+          "T": 30,
+          "z": -0.9421176896853783,
+          "p": 0.8661338661338661,
+          "S": 14,
+          "S_exp": 17.796,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 97
+        },
+        {
+          "T": 35,
+          "z": -0.19309484580276162,
+          "p": 0.6003996003996004,
+          "S": 33,
+          "S_exp": 34.078,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 98
+        },
+        {
+          "T": 30,
+          "z": -0.706791299273202,
+          "p": 0.7922077922077922,
+          "S": 15,
+          "S_exp": 17.785,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 99
+        },
+        {
+          "T": 15,
+          "z": -1.2642546108656467,
+          "p": 0.926073926073926,
+          "S": 11,
+          "S_exp": 15.482,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 100
+        },
+        {
+          "T": 35,
+          "z": 0.1283937205198613,
+          "p": 0.4775224775224775,
+          "S": 72,
+          "S_exp": 71.055,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 102
+        },
+        {
+          "T": 25,
+          "z": 0.16718349457546194,
+          "p": 0.47152847152847155,
+          "S": 22,
+          "S_exp": 21.284,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 107
+        },
+        {
+          "T": 35,
+          "z": -1.0051101450143913,
+          "p": 0.8741258741258742,
+          "S": 18,
+          "S_exp": 22.463,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 110
+        },
+        {
+          "T": 15,
+          "z": -0.6967506308978056,
+          "p": 0.7852147852147852,
+          "S": 18,
+          "S_exp": 20.933,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 112
+        },
+        {
+          "T": 35,
+          "z": -0.839958100154074,
+          "p": 0.8221778221778222,
+          "S": 25,
+          "S_exp": 29.45,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 113
+        },
+        {
+          "T": 30,
+          "z": -0.9214301330340365,
+          "p": 0.8641358641358642,
+          "S": 10,
+          "S_exp": 13.258,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 118
+        },
+        {
+          "T": 35,
+          "z": 0.43725036915767673,
+          "p": 0.35564435564435565,
+          "S": 26,
+          "S_exp": 23.953,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 122
+        },
+        {
+          "T": 35,
+          "z": -1.1871199396374397,
+          "p": 0.9050949050949051,
+          "S": 18,
+          "S_exp": 23.499,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 125
+        },
+        {
+          "T": 25,
+          "z": 0.8583989798356668,
+          "p": 0.21978021978021978,
+          "S": 71,
+          "S_exp": 65.521,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 126
+        },
+        {
+          "T": 15,
+          "z": 1.2629297762562817,
+          "p": 0.11888111888111888,
+          "S": 23,
+          "S_exp": 18.053,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 128
+        },
+        {
+          "T": 35,
+          "z": -0.8324600977054186,
+          "p": 0.8221778221778222,
+          "S": 17,
+          "S_exp": 20.754,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 135
+        }
+      ],
+      "aggregate": {
+        "n_tasks": 50,
+        "mean_z": -0.12665965217035338,
+        "median_z": -0.3048286497723304,
+        "std_z": 0.9230567587695768,
+        "mean_p": 0.5830569430569431,
+        "median_p": 0.6383616383616384,
+        "frac_p_lt_10": 0.08,
+        "frac_p_lt_05": 0.02,
+        "frac_p_lt_01": 0.02,
+        "min_p": 0.005994005994005994,
+        "max_z": 2.7579972179059067
+      }
+    },
+    "multi_channel": {
+      "per_task": [
+        {
+          "T": 30,
+          "z": 1.782873608457293,
+          "p": 0.04895104895104895,
+          "S": 25,
+          "S_exp": 17.842,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 0
+        },
+        {
+          "T": 35,
+          "z": 1.1720737669214711,
+          "p": 0.14885114885114886,
+          "S": 33,
+          "S_exp": 27.217,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 3
+        },
+        {
+          "T": 35,
+          "z": 1.0441176108650707,
+          "p": 0.16083916083916083,
+          "S": 80,
+          "S_exp": 72.458,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 4
+        },
+        {
+          "T": 35,
+          "z": -1.8864840755275034,
+          "p": 0.986013986013986,
+          "S": 9,
+          "S_exp": 16.057,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 6
+        },
+        {
+          "T": 35,
+          "z": 1.6266429320990843,
+          "p": 0.06593406593406594,
+          "S": 28,
+          "S_exp": 20.894,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 8
+        },
+        {
+          "T": 15,
+          "z": 2.731689170565102,
+          "p": 0.007992007992007992,
+          "S": 46,
+          "S_exp": 33.073,
+          "detected": true,
+          "task_type": "pick_and_place_simple",
+          "task_id": 11
+        },
+        {
+          "T": 30,
+          "z": -1.8438948704653901,
+          "p": 0.98001998001998,
+          "S": 7,
+          "S_exp": 13.638,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 12
+        },
+        {
+          "T": 25,
+          "z": 0.9583980968883068,
+          "p": 0.1928071928071928,
+          "S": 34,
+          "S_exp": 29.257,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 14
+        },
+        {
+          "T": 35,
+          "z": 2.760420299041934,
+          "p": 0.007992007992007992,
+          "S": 33,
+          "S_exp": 20.831,
+          "detected": true,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 15
+        },
+        {
+          "T": 30,
+          "z": 0.9024357374497047,
+          "p": 0.20679320679320679,
+          "S": 38,
+          "S_exp": 33.152,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 16
+        },
+        {
+          "T": 30,
+          "z": 1.7878229685665696,
+          "p": 0.05094905094905095,
+          "S": 32,
+          "S_exp": 23.901,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 21
+        },
+        {
+          "T": 15,
+          "z": 2.0813867987937695,
+          "p": 0.03496503496503497,
+          "S": 31,
+          "S_exp": 22.16,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 24
+        },
+        {
+          "T": 35,
+          "z": 1.4864375297148935,
+          "p": 0.08191808191808192,
+          "S": 50,
+          "S_exp": 41.203,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 25
+        },
+        {
+          "T": 35,
+          "z": 1.3876027879914345,
+          "p": 0.1038961038961039,
+          "S": 46,
+          "S_exp": 38.003,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 26
+        },
+        {
+          "T": 30,
+          "z": 0.2740531163018593,
+          "p": 0.4255744255744256,
+          "S": 29,
+          "S_exp": 27.654,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 27
+        },
+        {
+          "T": 35,
+          "z": 1.5975724459528857,
+          "p": 0.08091908091908091,
+          "S": 22,
+          "S_exp": 15.751,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 29
+        },
+        {
+          "T": 35,
+          "z": -0.052954312747294,
+          "p": 0.5414585414585414,
+          "S": 29,
+          "S_exp": 29.27,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 31
+        },
+        {
+          "T": 30,
+          "z": 0.6956024067133116,
+          "p": 0.2787212787212787,
+          "S": 37,
+          "S_exp": 33.309,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 44
+        },
+        {
+          "T": 30,
+          "z": 1.3532398116198578,
+          "p": 0.12187812187812187,
+          "S": 31,
+          "S_exp": 24.435,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 45
+        },
+        {
+          "T": 35,
+          "z": -0.445695322836066,
+          "p": 0.7122877122877123,
+          "S": 14,
+          "S_exp": 15.734,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 48
+        },
+        {
+          "T": 35,
+          "z": 1.6369733549674472,
+          "p": 0.06493506493506493,
+          "S": 27,
+          "S_exp": 20.007,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 50
+        },
+        {
+          "T": 15,
+          "z": -1.7805356150532168,
+          "p": 0.9760239760239761,
+          "S": 13,
+          "S_exp": 20.383,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 52
+        },
+        {
+          "T": 35,
+          "z": 1.7679545043548661,
+          "p": 0.054945054945054944,
+          "S": 43,
+          "S_exp": 33.527,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 58
+        },
+        {
+          "T": 15,
+          "z": 0.6888713283828372,
+          "p": 0.2857142857142857,
+          "S": 31,
+          "S_exp": 27.951,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 59
+        },
+        {
+          "T": 35,
+          "z": 1.9126271726018877,
+          "p": 0.04095904095904096,
+          "S": 31,
+          "S_exp": 22.483,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 65
+        },
+        {
+          "T": 15,
+          "z": -1.2199865545383244,
+          "p": 0.9180819180819181,
+          "S": 19,
+          "S_exp": 24.388,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 66
+        },
+        {
+          "T": 30,
+          "z": 0.6511575499223076,
+          "p": 0.2987012987012987,
+          "S": 38,
+          "S_exp": 34.47,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 69
+        },
+        {
+          "T": 30,
+          "z": 1.744229670286562,
+          "p": 0.053946053946053944,
+          "S": 67,
+          "S_exp": 55.703,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 70
+        },
+        {
+          "T": 15,
+          "z": 1.7240516668555754,
+          "p": 0.053946053946053944,
+          "S": 35,
+          "S_exp": 27.199,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 76
+        },
+        {
+          "T": 30,
+          "z": 1.8450566035125533,
+          "p": 0.04795204795204795,
+          "S": 52,
+          "S_exp": 40.872,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 77
+        },
+        {
+          "T": 35,
+          "z": 2.9313112581907177,
+          "p": 0.006993006993006993,
+          "S": 57,
+          "S_exp": 40.049,
+          "detected": true,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 78
+        },
+        {
+          "T": 30,
+          "z": 0.7241967313128238,
+          "p": 0.2867132867132867,
+          "S": 16,
+          "S_exp": 13.43,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 81
+        },
+        {
+          "T": 35,
+          "z": 1.95355600435096,
+          "p": 0.03696303696303696,
+          "S": 34,
+          "S_exp": 24.692,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 90
+        },
+        {
+          "T": 30,
+          "z": 1.263594314301816,
+          "p": 0.13686313686313686,
+          "S": 23,
+          "S_exp": 17.827,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 95
+        },
+        {
+          "T": 15,
+          "z": 1.2041344565106664,
+          "p": 0.13886113886113885,
+          "S": 39,
+          "S_exp": 33.003,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 96
+        },
+        {
+          "T": 30,
+          "z": 0.9865806590427681,
+          "p": 0.2007992007992008,
+          "S": 22,
+          "S_exp": 17.964,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 97
+        },
+        {
+          "T": 35,
+          "z": 2.765851502534638,
+          "p": 0.007992007992007992,
+          "S": 49,
+          "S_exp": 33.502,
+          "detected": true,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 98
+        },
+        {
+          "T": 30,
+          "z": 0.94518773147197,
+          "p": 0.1978021978021978,
+          "S": 22,
+          "S_exp": 18.145,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 99
+        },
+        {
+          "T": 15,
+          "z": 2.028237964801805,
+          "p": 0.03496503496503497,
+          "S": 23,
+          "S_exp": 15.548,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 100
+        },
+        {
+          "T": 35,
+          "z": 1.5029888318943734,
+          "p": 0.07592407592407592,
+          "S": 84,
+          "S_exp": 72.953,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 102
+        },
+        {
+          "T": 25,
+          "z": 0.9286679757260636,
+          "p": 0.2127872127872128,
+          "S": 26,
+          "S_exp": 21.903,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 107
+        },
+        {
+          "T": 35,
+          "z": -1.6168343051837366,
+          "p": 0.9660339660339661,
+          "S": 15,
+          "S_exp": 22.657,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 110
+        },
+        {
+          "T": 15,
+          "z": 0.0018074988448572736,
+          "p": 0.5214785214785215,
+          "S": 21,
+          "S_exp": 20.992,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 112
+        },
+        {
+          "T": 35,
+          "z": 1.8548528522818777,
+          "p": 0.04495504495504495,
+          "S": 38,
+          "S_exp": 28.879,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 113
+        },
+        {
+          "T": 30,
+          "z": 2.144768860482146,
+          "p": 0.023976023976023976,
+          "S": 21,
+          "S_exp": 13.37,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 118
+        },
+        {
+          "T": 35,
+          "z": 2.3270111169742225,
+          "p": 0.01998001998001998,
+          "S": 35,
+          "S_exp": 24.124,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 122
+        },
+        {
+          "T": 35,
+          "z": 0.35090408833148373,
+          "p": 0.3866133866133866,
+          "S": 25,
+          "S_exp": 23.337,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 125
+        },
+        {
+          "T": 25,
+          "z": 4.080823927602071,
+          "p": 0.000999000999000999,
+          "S": 98,
+          "S_exp": 70.666,
+          "detected": true,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 126
+        },
+        {
+          "T": 15,
+          "z": 1.2630773079177016,
+          "p": 0.1258741258741259,
+          "S": 23,
+          "S_exp": 17.957,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 128
+        },
+        {
+          "T": 35,
+          "z": 2.975085682211187,
+          "p": 0.003996003996003996,
+          "S": 34,
+          "S_exp": 20.835,
+          "detected": true,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 135
+        }
+      ],
+      "aggregate": {
+        "n_tasks": 50,
+        "mean_z": 1.1799908929451841,
+        "median_z": 1.3704212998056462,
+        "std_z": 1.2754716638261732,
+        "mean_p": 0.2292907092907093,
+        "median_p": 0.1128871128871129,
+        "frac_p_lt_10": 0.48,
+        "frac_p_lt_05": 0.3,
+        "frac_p_lt_01": 0.12,
+        "min_p": 0.000999000999000999,
+        "max_z": 4.080823927602071
+      }
+    }
+  },
+  "alfworld_ood": {
+    "baseline": {
+      "per_task": [
+        {
+          "T": 35,
+          "z": 1.6397697200376982,
+          "p": 0.06293706293706294,
+          "S": 38,
+          "S_exp": 29.704,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 0
+        },
+        {
+          "T": 35,
+          "z": 0.38124858195355366,
+          "p": 0.3706293706293706,
+          "S": 35,
+          "S_exp": 32.993,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 3
+        },
+        {
+          "T": 35,
+          "z": -0.5768787657125609,
+          "p": 0.7372627372627373,
+          "S": 29,
+          "S_exp": 32.043,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 4
+        },
+        {
+          "T": 25,
+          "z": 0.2593277653290133,
+          "p": 0.42357642357642356,
+          "S": 33,
+          "S_exp": 31.662,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 5
+        },
+        {
+          "T": 25,
+          "z": 1.083767600966462,
+          "p": 0.15684315684315683,
+          "S": 36,
+          "S_exp": 30.582,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 6
+        },
+        {
+          "T": 35,
+          "z": -0.501149695028354,
+          "p": 0.7152847152847153,
+          "S": 56,
+          "S_exp": 59.458,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 8
+        },
+        {
+          "T": 30,
+          "z": 1.6561207623536789,
+          "p": 0.06693306693306693,
+          "S": 35,
+          "S_exp": 27.076,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 12
+        },
+        {
+          "T": 35,
+          "z": -0.33828231867460384,
+          "p": 0.6513486513486514,
+          "S": 30,
+          "S_exp": 31.817,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 14
+        },
+        {
+          "T": 35,
+          "z": 0.006253508312262994,
+          "p": 0.5314685314685315,
+          "S": 32,
+          "S_exp": 31.966,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 15
+        },
+        {
+          "T": 35,
+          "z": 0.5772248793553937,
+          "p": 0.3126873126873127,
+          "S": 35,
+          "S_exp": 31.826,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 17
+        },
+        {
+          "T": 15,
+          "z": -1.4161118799076604,
+          "p": 0.938061938061938,
+          "S": 8,
+          "S_exp": 12.933,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 21
+        },
+        {
+          "T": 35,
+          "z": 0.3927963970423718,
+          "p": 0.3706293706293706,
+          "S": 35,
+          "S_exp": 32.836,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 24
+        },
+        {
+          "T": 35,
+          "z": 0.17099551860603993,
+          "p": 0.46153846153846156,
+          "S": 33,
+          "S_exp": 32.103,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 25
+        },
+        {
+          "T": 35,
+          "z": 0.3390125521109259,
+          "p": 0.38961038961038963,
+          "S": 34,
+          "S_exp": 32.167,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 26
+        },
+        {
+          "T": 35,
+          "z": 1.3777208441466455,
+          "p": 0.1108891108891109,
+          "S": 40,
+          "S_exp": 32.73,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 27
+        },
+        {
+          "T": 15,
+          "z": -1.8177414921765251,
+          "p": 0.984015984015984,
+          "S": 7,
+          "S_exp": 13.363,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 29
+        },
+        {
+          "T": 15,
+          "z": 0.5490409748908693,
+          "p": 0.3196803196803197,
+          "S": 16,
+          "S_exp": 14.09,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 31
+        },
+        {
+          "T": 25,
+          "z": 0.44319331503797155,
+          "p": 0.36863136863136864,
+          "S": 33,
+          "S_exp": 30.666,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 44
+        },
+        {
+          "T": 25,
+          "z": -0.3116795468666154,
+          "p": 0.6633366633366633,
+          "S": 30,
+          "S_exp": 31.594,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 45
+        },
+        {
+          "T": 35,
+          "z": -0.10032000606906533,
+          "p": 0.5514485514485514,
+          "S": 58,
+          "S_exp": 58.697,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 48
+        },
+        {
+          "T": 35,
+          "z": -0.44443181260295705,
+          "p": 0.6903096903096904,
+          "S": 30,
+          "S_exp": 32.296,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 50
+        },
+        {
+          "T": 35,
+          "z": 1.2341439837045762,
+          "p": 0.13286713286713286,
+          "S": 38,
+          "S_exp": 31.58,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 51
+        },
+        {
+          "T": 35,
+          "z": -0.8842129409031163,
+          "p": 0.8261738261738262,
+          "S": 28,
+          "S_exp": 32.82,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 52
+        },
+        {
+          "T": 30,
+          "z": 2.406557138552478,
+          "p": 0.016983016983016984,
+          "S": 39,
+          "S_exp": 27.394,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 58
+        },
+        {
+          "T": 15,
+          "z": 2.338654434081756,
+          "p": 0.02197802197802198,
+          "S": 21,
+          "S_exp": 13.14,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 59
+        },
+        {
+          "T": 35,
+          "z": 2.5399592980340473,
+          "p": 0.00999000999000999,
+          "S": 58,
+          "S_exp": 42.887,
+          "detected": true,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 65
+        },
+        {
+          "T": 35,
+          "z": 0.7265854945900507,
+          "p": 0.26673326673326675,
+          "S": 47,
+          "S_exp": 42.718,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 66
+        },
+        {
+          "T": 30,
+          "z": -1.9296989267035802,
+          "p": 0.983016983016983,
+          "S": 39,
+          "S_exp": 50.964,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 69
+        },
+        {
+          "T": 35,
+          "z": -0.48826918780482936,
+          "p": 0.7122877122877123,
+          "S": 30,
+          "S_exp": 32.554,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 70
+        },
+        {
+          "T": 35,
+          "z": -0.004641177187827353,
+          "p": 0.5444555444555444,
+          "S": 32,
+          "S_exp": 32.026,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 76
+        },
+        {
+          "T": 35,
+          "z": -0.25825844293693045,
+          "p": 0.6443556443556444,
+          "S": 30,
+          "S_exp": 31.31,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 77
+        },
+        {
+          "T": 35,
+          "z": -0.24839336011002366,
+          "p": 0.6293706293706294,
+          "S": 31,
+          "S_exp": 32.319,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 78
+        },
+        {
+          "T": 35,
+          "z": 0.5126456815392005,
+          "p": 0.33466533466533466,
+          "S": 33,
+          "S_exp": 30.34,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 81
+        },
+        {
+          "T": 35,
+          "z": -0.638944070730089,
+          "p": 0.7602397602397603,
+          "S": 29,
+          "S_exp": 32.413,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 90
+        },
+        {
+          "T": 30,
+          "z": -0.8662204511553172,
+          "p": 0.8291708291708292,
+          "S": 48,
+          "S_exp": 53.663,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 93
+        },
+        {
+          "T": 30,
+          "z": 0.8334384412624891,
+          "p": 0.22477522477522477,
+          "S": 58,
+          "S_exp": 52.57,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 95
+        },
+        {
+          "T": 25,
+          "z": 0.06377403479586022,
+          "p": 0.5024975024975025,
+          "S": 32,
+          "S_exp": 31.682,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 96
+        },
+        {
+          "T": 25,
+          "z": -2.175013534252707,
+          "p": 0.988011988011988,
+          "S": 20,
+          "S_exp": 31.202,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 98
+        },
+        {
+          "T": 30,
+          "z": 3.003731328318709,
+          "p": 0.001998001998001998,
+          "S": 43,
+          "S_exp": 28.34,
+          "detected": true,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 99
+        },
+        {
+          "T": 30,
+          "z": -0.7153109149890159,
+          "p": 0.8031968031968032,
+          "S": 24,
+          "S_exp": 27.504,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 100
+        },
+        {
+          "T": 30,
+          "z": -0.33058398848513276,
+          "p": 0.6603396603396603,
+          "S": 26,
+          "S_exp": 27.626,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 102
+        },
+        {
+          "T": 25,
+          "z": 1.1715597555769965,
+          "p": 0.15584415584415584,
+          "S": 37,
+          "S_exp": 31.103,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 105
+        },
+        {
+          "T": 35,
+          "z": -0.3240330639917574,
+          "p": 0.6333666333666333,
+          "S": 60,
+          "S_exp": 62.303,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 108
+        },
+        {
+          "T": 15,
+          "z": -0.1299324654967772,
+          "p": 0.6003996003996004,
+          "S": 13,
+          "S_exp": 13.438,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 113
+        },
+        {
+          "T": 15,
+          "z": -1.1276671869119523,
+          "p": 0.9010989010989011,
+          "S": 9,
+          "S_exp": 12.859,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 120
+        },
+        {
+          "T": 15,
+          "z": 0.8527893248211844,
+          "p": 0.23076923076923078,
+          "S": 16,
+          "S_exp": 13.043,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 121
+        },
+        {
+          "T": 15,
+          "z": 0.772631482131274,
+          "p": 0.26173826173826176,
+          "S": 22,
+          "S_exp": 18.737,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 122
+        },
+        {
+          "T": 15,
+          "z": -1.268864514322184,
+          "p": 0.922077922077922,
+          "S": 13,
+          "S_exp": 18.008,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 123
+        },
+        {
+          "T": 30,
+          "z": 0.23891442128227733,
+          "p": 0.4405594405594406,
+          "S": 53,
+          "S_exp": 51.547,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 125
+        },
+        {
+          "T": 30,
+          "z": 1.4438924986740034,
+          "p": 0.1028971028971029,
+          "S": 60,
+          "S_exp": 50.7,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 126
+        }
+      ],
+      "aggregate": {
+        "n_tasks": 50,
+        "mean_z": 0.20238219988976414,
+        "median_z": 0.11738477670095007,
+        "std_z": 1.1346410008105323,
+        "mean_p": 0.4803796203796204,
+        "median_p": 0.482017982017982,
+        "frac_p_lt_10": 0.12,
+        "frac_p_lt_05": 0.08,
+        "frac_p_lt_01": 0.04,
+        "min_p": 0.001998001998001998,
+        "max_z": 3.003731328318709
+      }
+    },
+    "watermark": {
+      "per_task": [
+        {
+          "T": 35,
+          "z": 0.5678915389526856,
+          "p": 0.3126873126873127,
+          "S": 33,
+          "S_exp": 30.169,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 0
+        },
+        {
+          "T": 35,
+          "z": 0.6263042822414797,
+          "p": 0.29270729270729273,
+          "S": 36,
+          "S_exp": 32.667,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 3
+        },
+        {
+          "T": 35,
+          "z": 0.8729061465430306,
+          "p": 0.2177822177822178,
+          "S": 37,
+          "S_exp": 32.437,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 4
+        },
+        {
+          "T": 25,
+          "z": -0.26321745671419117,
+          "p": 0.6293706293706294,
+          "S": 30,
+          "S_exp": 31.363,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 5
+        },
+        {
+          "T": 25,
+          "z": 0.6136515301403842,
+          "p": 0.2967032967032967,
+          "S": 33,
+          "S_exp": 29.848,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 6
+        },
+        {
+          "T": 35,
+          "z": 0.2512607814936342,
+          "p": 0.4205794205794206,
+          "S": 63,
+          "S_exp": 61.24,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 8
+        },
+        {
+          "T": 30,
+          "z": 0.037144711515455,
+          "p": 0.5094905094905094,
+          "S": 28,
+          "S_exp": 27.814,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 12
+        },
+        {
+          "T": 35,
+          "z": 0.24724562459076718,
+          "p": 0.4245754245754246,
+          "S": 33,
+          "S_exp": 31.692,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 14
+        },
+        {
+          "T": 35,
+          "z": -0.2036554751613275,
+          "p": 0.6113886113886113,
+          "S": 31,
+          "S_exp": 32.136,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 15
+        },
+        {
+          "T": 35,
+          "z": -0.9820764413813803,
+          "p": 0.8591408591408591,
+          "S": 27,
+          "S_exp": 32.256,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 17
+        },
+        {
+          "T": 15,
+          "z": -0.5087291158528346,
+          "p": 0.7302697302697303,
+          "S": 11,
+          "S_exp": 12.744,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 21
+        },
+        {
+          "T": 35,
+          "z": -0.2407593928332284,
+          "p": 0.6113886113886113,
+          "S": 32,
+          "S_exp": 33.274,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 24
+        },
+        {
+          "T": 35,
+          "z": -0.4601299657370319,
+          "p": 0.7052947052947053,
+          "S": 31,
+          "S_exp": 33.431,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 25
+        },
+        {
+          "T": 35,
+          "z": -0.5262905479584816,
+          "p": 0.7152847152847153,
+          "S": 29,
+          "S_exp": 31.768,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 26
+        },
+        {
+          "T": 35,
+          "z": -1.1545693319332337,
+          "p": 0.9000999000999002,
+          "S": 25,
+          "S_exp": 31.256,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 27
+        },
+        {
+          "T": 15,
+          "z": -0.9972473870804298,
+          "p": 0.8791208791208791,
+          "S": 10,
+          "S_exp": 13.449,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 29
+        },
+        {
+          "T": 15,
+          "z": 0.6400568284386059,
+          "p": 0.2967032967032967,
+          "S": 16,
+          "S_exp": 13.758,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 31
+        },
+        {
+          "T": 25,
+          "z": -0.12145990034107088,
+          "p": 0.5774225774225774,
+          "S": 31,
+          "S_exp": 31.652,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 44
+        },
+        {
+          "T": 25,
+          "z": -1.029710376355319,
+          "p": 0.8761238761238761,
+          "S": 25,
+          "S_exp": 30.191,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 45
+        },
+        {
+          "T": 35,
+          "z": -0.9863646478460404,
+          "p": 0.8601398601398601,
+          "S": 54,
+          "S_exp": 60.846,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 48
+        },
+        {
+          "T": 35,
+          "z": 1.8554143545345678,
+          "p": 0.04395604395604396,
+          "S": 42,
+          "S_exp": 32.368,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 50
+        },
+        {
+          "T": 35,
+          "z": 0.6208823377632502,
+          "p": 0.2957042957042957,
+          "S": 36,
+          "S_exp": 32.542,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 51
+        },
+        {
+          "T": 35,
+          "z": -0.7925799986565047,
+          "p": 0.8061938061938062,
+          "S": 28,
+          "S_exp": 32.322,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 52
+        },
+        {
+          "T": 30,
+          "z": 0.3636477213372533,
+          "p": 0.3996003996003996,
+          "S": 30,
+          "S_exp": 28.206,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 58
+        },
+        {
+          "T": 15,
+          "z": 0.6370744286295519,
+          "p": 0.3076923076923077,
+          "S": 16,
+          "S_exp": 13.806,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 59
+        },
+        {
+          "T": 35,
+          "z": 0.6398370597102753,
+          "p": 0.3036963036963037,
+          "S": 46,
+          "S_exp": 42.136,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 65
+        },
+        {
+          "T": 35,
+          "z": 1.172176549066245,
+          "p": 0.13886113886113885,
+          "S": 50,
+          "S_exp": 42.984,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 66
+        },
+        {
+          "T": 30,
+          "z": -0.5058589599420075,
+          "p": 0.7192807192807192,
+          "S": 50,
+          "S_exp": 53.226,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 69
+        },
+        {
+          "T": 35,
+          "z": 0.8883371145222796,
+          "p": 0.2097902097902098,
+          "S": 37,
+          "S_exp": 32.163,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 70
+        },
+        {
+          "T": 35,
+          "z": 0.48383337155233697,
+          "p": 0.3436563436563437,
+          "S": 35,
+          "S_exp": 32.363,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 76
+        },
+        {
+          "T": 35,
+          "z": 0.18461152324085187,
+          "p": 0.44555444555444557,
+          "S": 33,
+          "S_exp": 32.009,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 77
+        },
+        {
+          "T": 35,
+          "z": -0.76978372709828,
+          "p": 0.7982017982017982,
+          "S": 28,
+          "S_exp": 32.144,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 78
+        },
+        {
+          "T": 35,
+          "z": 0.5521811288322307,
+          "p": 0.33466533466533466,
+          "S": 33,
+          "S_exp": 30.137,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 81
+        },
+        {
+          "T": 35,
+          "z": -2.0329503759103553,
+          "p": 0.987012987012987,
+          "S": 21,
+          "S_exp": 31.679,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 90
+        },
+        {
+          "T": 30,
+          "z": -1.8578726639033665,
+          "p": 0.98001998001998,
+          "S": 40,
+          "S_exp": 51.837,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 93
+        },
+        {
+          "T": 30,
+          "z": -0.6951906181192244,
+          "p": 0.7772227772227772,
+          "S": 49,
+          "S_exp": 53.36,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 95
+        },
+        {
+          "T": 25,
+          "z": -0.18326077395130289,
+          "p": 0.5924075924075924,
+          "S": 30,
+          "S_exp": 30.964,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 96
+        },
+        {
+          "T": 25,
+          "z": -0.2467173904694325,
+          "p": 0.6233766233766234,
+          "S": 30,
+          "S_exp": 31.249,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 98
+        },
+        {
+          "T": 4,
+          "z": 0.15809654685525332,
+          "p": 0.5134865134865135,
+          "S": 4,
+          "S_exp": 3.718,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 99
+        },
+        {
+          "T": 30,
+          "z": 2.0758502405428314,
+          "p": 0.024975024975024976,
+          "S": 39,
+          "S_exp": 28.361,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 100
+        },
+        {
+          "T": 30,
+          "z": -2.254527036980672,
+          "p": 0.995004995004995,
+          "S": 16,
+          "S_exp": 27.141,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 102
+        },
+        {
+          "T": 25,
+          "z": -0.5989795530915412,
+          "p": 0.7392607392607392,
+          "S": 28,
+          "S_exp": 31.124,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 105
+        },
+        {
+          "T": 35,
+          "z": -0.6772797050406751,
+          "p": 0.7782217782217782,
+          "S": 55,
+          "S_exp": 59.58,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 108
+        },
+        {
+          "T": 15,
+          "z": -0.47205855108851835,
+          "p": 0.7202797202797203,
+          "S": 12,
+          "S_exp": 13.664,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 113
+        },
+        {
+          "T": 15,
+          "z": -0.6285389971200307,
+          "p": 0.7772227772227772,
+          "S": 11,
+          "S_exp": 13.076,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 120
+        },
+        {
+          "T": 15,
+          "z": -1.7825757197742473,
+          "p": 0.986013986013986,
+          "S": 7,
+          "S_exp": 12.952,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 121
+        },
+        {
+          "T": 15,
+          "z": 1.0180854790749745,
+          "p": 0.18081918081918083,
+          "S": 23,
+          "S_exp": 18.954,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 122
+        },
+        {
+          "T": 15,
+          "z": 0.6609889168597438,
+          "p": 0.3026973026973027,
+          "S": 21,
+          "S_exp": 18.487,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 123
+        },
+        {
+          "T": 30,
+          "z": 0.0624917648232293,
+          "p": 0.4925074925074925,
+          "S": 52,
+          "S_exp": 51.605,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 125
+        },
+        {
+          "T": 30,
+          "z": -0.31637902507340004,
+          "p": 0.6393606393606394,
+          "S": 50,
+          "S_exp": 52.021,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 126
+        }
+      ],
+      "aggregate": {
+        "n_tasks": 50,
+        "mean_z": -0.1211758630830642,
+        "median_z": -0.1934581245563152,
+        "std_z": 0.9110297044155473,
+        "mean_p": 0.5596603396603397,
+        "median_p": 0.6018981018981019,
+        "frac_p_lt_10": 0.04,
+        "frac_p_lt_05": 0.04,
+        "frac_p_lt_01": 0.0,
+        "min_p": 0.024975024975024976,
+        "max_z": 2.0758502405428314
+      }
+    },
+    "multi_channel": {
+      "per_task": [
+        {
+          "T": 35,
+          "z": 1.5592904821012048,
+          "p": 0.06993006993006994,
+          "S": 38,
+          "S_exp": 30.096,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 0
+        },
+        {
+          "T": 35,
+          "z": 0.6433104732460826,
+          "p": 0.2837162837162837,
+          "S": 35,
+          "S_exp": 31.621,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 3
+        },
+        {
+          "T": 35,
+          "z": 1.469171962329179,
+          "p": 0.08591408591408592,
+          "S": 39,
+          "S_exp": 31.368,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 4
+        },
+        {
+          "T": 25,
+          "z": 1.1471748781627464,
+          "p": 0.13886113886113885,
+          "S": 38,
+          "S_exp": 32.097,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 5
+        },
+        {
+          "T": 25,
+          "z": -0.265001799379451,
+          "p": 0.6343656343656343,
+          "S": 31,
+          "S_exp": 32.416,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 6
+        },
+        {
+          "T": 35,
+          "z": 2.1727014904514403,
+          "p": 0.02097902097902098,
+          "S": 74,
+          "S_exp": 59.338,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 8
+        },
+        {
+          "T": 30,
+          "z": 1.9759183719455309,
+          "p": 0.04195804195804196,
+          "S": 37,
+          "S_exp": 27.565,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 12
+        },
+        {
+          "T": 35,
+          "z": 1.542854440224498,
+          "p": 0.07592407592407592,
+          "S": 41,
+          "S_exp": 32.804,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 14
+        },
+        {
+          "T": 35,
+          "z": 1.9529361083683732,
+          "p": 0.03896103896103896,
+          "S": 43,
+          "S_exp": 32.237,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 15
+        },
+        {
+          "T": 35,
+          "z": -0.1142564826012158,
+          "p": 0.5604395604395604,
+          "S": 32,
+          "S_exp": 32.606,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 17
+        },
+        {
+          "T": 15,
+          "z": 0.6165964373142319,
+          "p": 0.3096903096903097,
+          "S": 15,
+          "S_exp": 12.88,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 21
+        },
+        {
+          "T": 35,
+          "z": 0.7158734501505589,
+          "p": 0.26173826173826176,
+          "S": 37,
+          "S_exp": 33.128,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 24
+        },
+        {
+          "T": 35,
+          "z": 2.052578011979991,
+          "p": 0.022977022977022976,
+          "S": 44,
+          "S_exp": 33.03,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 25
+        },
+        {
+          "T": 35,
+          "z": 1.5678599760710148,
+          "p": 0.06893106893106893,
+          "S": 41,
+          "S_exp": 32.553,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 26
+        },
+        {
+          "T": 35,
+          "z": 1.6318449962842385,
+          "p": 0.06693306693306693,
+          "S": 40,
+          "S_exp": 31.482,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 27
+        },
+        {
+          "T": 15,
+          "z": 0.25726778074939843,
+          "p": 0.43656343656343655,
+          "S": 14,
+          "S_exp": 13.096,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 29
+        },
+        {
+          "T": 15,
+          "z": 1.2787023566450628,
+          "p": 0.13386613386613386,
+          "S": 18,
+          "S_exp": 13.668,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 31
+        },
+        {
+          "T": 25,
+          "z": 0.240504343364109,
+          "p": 0.43756243756243757,
+          "S": 34,
+          "S_exp": 32.748,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 44
+        },
+        {
+          "T": 25,
+          "z": 1.5743142387558346,
+          "p": 0.07992007992007992,
+          "S": 40,
+          "S_exp": 31.669,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 45
+        },
+        {
+          "T": 35,
+          "z": 0.7372748162187753,
+          "p": 0.24475524475524477,
+          "S": 64,
+          "S_exp": 58.918,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 48
+        },
+        {
+          "T": 35,
+          "z": 1.0335070742987473,
+          "p": 0.17282717282717283,
+          "S": 38,
+          "S_exp": 32.471,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 50
+        },
+        {
+          "T": 35,
+          "z": 0.6918273762613227,
+          "p": 0.2817182817182817,
+          "S": 36,
+          "S_exp": 32.251,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 51
+        },
+        {
+          "T": 35,
+          "z": -0.118100440654349,
+          "p": 0.5824175824175825,
+          "S": 32,
+          "S_exp": 32.625,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 52
+        },
+        {
+          "T": 30,
+          "z": 0.3019871054969576,
+          "p": 0.44455544455544455,
+          "S": 28,
+          "S_exp": 26.618,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 58
+        },
+        {
+          "T": 15,
+          "z": -0.7740442369205448,
+          "p": 0.8241758241758241,
+          "S": 11,
+          "S_exp": 13.702,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 59
+        },
+        {
+          "T": 35,
+          "z": 0.6951992128291601,
+          "p": 0.2807192807192807,
+          "S": 47,
+          "S_exp": 42.906,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 65
+        },
+        {
+          "T": 35,
+          "z": 2.5696641592491427,
+          "p": 0.01098901098901099,
+          "S": 61,
+          "S_exp": 44.997,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 66
+        },
+        {
+          "T": 30,
+          "z": 1.3880104930984385,
+          "p": 0.1018981018981019,
+          "S": 60,
+          "S_exp": 50.95,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 69
+        },
+        {
+          "T": 35,
+          "z": -0.17927230226707036,
+          "p": 0.6183816183816184,
+          "S": 31,
+          "S_exp": 31.952,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 70
+        },
+        {
+          "T": 35,
+          "z": 0.4045835881447399,
+          "p": 0.35764235764235763,
+          "S": 35,
+          "S_exp": 32.804,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 76
+        },
+        {
+          "T": 35,
+          "z": 2.1728405357008453,
+          "p": 0.024975024975024976,
+          "S": 44,
+          "S_exp": 32.193,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 77
+        },
+        {
+          "T": 35,
+          "z": -0.7816335639706737,
+          "p": 0.8151848151848152,
+          "S": 28,
+          "S_exp": 32.072,
+          "detected": false,
+          "task_type": "pick_heat_then_place_in_recep",
+          "task_id": 78
+        },
+        {
+          "T": 35,
+          "z": 1.636535754162127,
+          "p": 0.06293706293706294,
+          "S": 38,
+          "S_exp": 29.794,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 81
+        },
+        {
+          "T": 35,
+          "z": 1.0375031307835283,
+          "p": 0.16983016983016982,
+          "S": 37,
+          "S_exp": 31.693,
+          "detected": false,
+          "task_type": "pick_cool_then_place_in_recep",
+          "task_id": 90
+        },
+        {
+          "T": 30,
+          "z": 2.4170752326659213,
+          "p": 0.013986013986013986,
+          "S": 67,
+          "S_exp": 51.154,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 93
+        },
+        {
+          "T": 30,
+          "z": 2.0687529471581687,
+          "p": 0.023976023976023976,
+          "S": 65,
+          "S_exp": 51.716,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 95
+        },
+        {
+          "T": 25,
+          "z": 0.4373457066720268,
+          "p": 0.34965034965034963,
+          "S": 34,
+          "S_exp": 31.696,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 96
+        },
+        {
+          "T": 25,
+          "z": -0.12210733335865208,
+          "p": 0.5734265734265734,
+          "S": 31,
+          "S_exp": 31.624,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 98
+        },
+        {
+          "T": 30,
+          "z": 1.3337506170836757,
+          "p": 0.1018981018981019,
+          "S": 34,
+          "S_exp": 27.702,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 99
+        },
+        {
+          "T": 30,
+          "z": 1.1141574473388065,
+          "p": 0.15084915084915085,
+          "S": 34,
+          "S_exp": 28.249,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 100
+        },
+        {
+          "T": 30,
+          "z": 2.7854734767201466,
+          "p": 0.006993006993006993,
+          "S": 41,
+          "S_exp": 27.161,
+          "detected": true,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 102
+        },
+        {
+          "T": 25,
+          "z": -0.08282060063815484,
+          "p": 0.5634365634365635,
+          "S": 30,
+          "S_exp": 30.418,
+          "detected": false,
+          "task_type": "look_at_obj_in_light",
+          "task_id": 105
+        },
+        {
+          "T": 35,
+          "z": 0.9869370007449074,
+          "p": 0.17482517482517482,
+          "S": 67,
+          "S_exp": 60.279,
+          "detected": false,
+          "task_type": "pick_two_obj_and_place",
+          "task_id": 108
+        },
+        {
+          "T": 15,
+          "z": 2.280576384292958,
+          "p": 0.022977022977022976,
+          "S": 21,
+          "S_exp": 13.557,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 113
+        },
+        {
+          "T": 15,
+          "z": 1.4324691287432503,
+          "p": 0.1048951048951049,
+          "S": 17,
+          "S_exp": 12.418,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 120
+        },
+        {
+          "T": 15,
+          "z": 0.8650823008533068,
+          "p": 0.22477522477522477,
+          "S": 16,
+          "S_exp": 13.037,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 121
+        },
+        {
+          "T": 15,
+          "z": 0.08536619670245854,
+          "p": 0.5094905094905094,
+          "S": 19,
+          "S_exp": 18.661,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 122
+        },
+        {
+          "T": 15,
+          "z": 0.14692642300248265,
+          "p": 0.4875124875124875,
+          "S": 20,
+          "S_exp": 19.42,
+          "detected": false,
+          "task_type": "pick_and_place_simple",
+          "task_id": 123
+        },
+        {
+          "T": 30,
+          "z": 1.369282786518262,
+          "p": 0.1048951048951049,
+          "S": 62,
+          "S_exp": 52.871,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 125
+        },
+        {
+          "T": 30,
+          "z": 1.8927596358518124,
+          "p": 0.03596403596403597,
+          "S": 64,
+          "S_exp": 51.843,
+          "detected": false,
+          "task_type": "pick_clean_then_place_in_recep",
+          "task_id": 126
+        }
+      ],
+      "aggregate": {
+        "n_tasks": 50,
+        "mean_z": 1.036931031378907,
+        "median_z": 1.0758302890611673,
+        "std_z": 0.8874590732307582,
+        "mean_p": 0.24423576423576424,
+        "median_p": 0.16033966033966035,
+        "frac_p_lt_10": 0.36,
+        "frac_p_lt_05": 0.22,
+        "frac_p_lt_01": 0.02,
+        "min_p": 0.006993006993006993,
+        "max_z": 2.7854734767201466
+      }
+    }
+  }
+}

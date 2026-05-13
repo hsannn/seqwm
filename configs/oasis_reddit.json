@@ -1,0 +1,34 @@
+{
+    "_comment": "OASIS Reddit simulation — single agent, 100 steps",
+    "oasis": {
+        "oasis_root": "/scratch2/sunny5574/AgentMark/experiments/oasis_watermark/oasis",
+        "num_steps": 100,
+        "num_npc_agents": 3,
+        "persona": "tech_geek",
+        "seed": 2025
+    },
+    "llm": {
+        "model": "meta-llama/Llama-3.2-3B-Instruct",
+        "use_local": true,
+        "device": "cuda",
+        "torch_dtype": "float16"
+    },
+    "exp_rounds": 1,
+    "temperature": 0.7,
+    "watermark": {
+        "key": 2025,
+        "n_guide": 2,
+        "n_min": 1,
+        "window_size": 3,
+        "threshold": 2.0,
+        "gamma_base": 0.5,
+        "gamma_min": 0.3,
+        "gamma_max": 1.5,
+        "alpha": 0.5,
+        "delta": 0.2,
+        "m_channels": 8,
+        "gamma_mc": 2.0,
+        "M_calibration": 1000,
+        "detection_alpha": 0.01
+    }
+}
